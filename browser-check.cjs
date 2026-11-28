@@ -27,7 +27,11 @@ const path=require('node:path');
    await page.waitForTimeout(100);
    assert.equal(requests,0);assert.equal(navigations,0);
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
-   assert.equal(await page.locator('#china .card').count(),1);
+   assert.equal(await page.locator('#china .card').count(),2);
+   await page.locator('a.card[href="reviews/china/ten-steakhouse.html"]').click();
+   assert.equal(await page.locator('h1').textContent(),'I came to TEN. Steakhouse for the Beef Wellington');
+   assert.ok((await page.locator('.prose').textContent()).includes('Taste: 4.8/5'));
+   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
    console.log(`PASS ${width}px: all tabs, keyboard, no requests/navigation, same document, no overflow`);
    await page.close();
   }

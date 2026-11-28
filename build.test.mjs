@@ -2,15 +2,20 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 
-test('homepage has bio, region sections and one complete card', async()=>{
+test('homepage has bio, region sections and both review cards', async()=>{
  const h=await readFile('dist/index.html','utf8');
  for(const text of ['I’m Felix.','id="china"','href="us.html"','href="europe.html"','🇨🇳','🇺🇸','🇪🇺','Brisket in Shenzhen','November 2026','Brewtown, Shenzhen, China','reviews/china/half-ton.html']) assert.ok(h.includes(text),text);
- assert.equal((h.match(/class="card"/g)||[]).length,1);
+ assert.equal((h.match(/class="card"/g)||[]).length,2);
+ assert.ok(h.includes('reviews/china/ten-steakhouse.html'));
  assert.ok(h.indexOf('I’m Felix.')<h.indexOf('id="china"'));
  assert.ok(h.includes('data:image/svg+xml;base64,'));
  assert.ok(!/https?:\/\//.test(h));
  assert.equal((h.match(/role="tabpanel"/g)||[]).length,3);
  assert.equal((h.match(/<button type="button" role="tab"/g)||[]).length,3);
+});
+test('TEN review preserves the approved article and ratings', async()=>{
+ const h=await readFile('dist/reviews/china/ten-steakhouse.html','utf8');
+ for(const text of ['I came to TEN. Steakhouse for the Beef Wellington','Houhai, Shenzhen, China','Glenfiddich 18','188 RMB','just under 300 RMB','50% more','Taste: 4.8/5','Atmosphere: 3.5/5','Service: 4.5/5','Price: Medium-high for the area','Value: High','no venue photograph supplied']) assert.ok(h.includes(text),text);
 });
 test('regions open separately rather than stacking sections', async()=>{
  for(const region of ['china','us','europe']) {
