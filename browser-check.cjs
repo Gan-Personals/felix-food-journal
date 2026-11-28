@@ -32,6 +32,11 @@ const path=require('node:path');
    assert.equal(await page.locator('h1').textContent(),'I came to TEN. Steakhouse for the Beef Wellington');
    assert.ok((await page.locator('.prose').textContent()).includes('Taste: 4.8/5'));
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+   assert.equal(await page.locator('.photo-placeholder').count(),6);
+   await page.goto(new URL('reviews/china/half-ton.html',initialUrl).href);
+   assert.equal(await page.locator('h1').textContent(),'Brisket and a Pale Ale at Half-ton');
+   assert.equal(await page.locator('.photo-placeholder').count(),2);
+   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
    console.log(`PASS ${width}px: all tabs, keyboard, no requests/navigation, same document, no overflow`);
    await page.close();
   }

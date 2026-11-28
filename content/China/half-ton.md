@@ -1,5 +1,5 @@
 ---
-title: "Brisket in Shenzhen"
+title: "Brisket and a Pale Ale at Half-ton"
 subtitle: "Half-ton Brewing Corporation: tender brisket, a crisp pale ale, and a rainy evening in Brewtown."
 region: "China"
 location: "Brewtown, Shenzhen, China"
@@ -8,22 +8,24 @@ cover: "images/half-ton-placeholder.svg"
 cover_alt: "Typographic cover placeholder; original venue photograph not yet supplied"
 ---
 
-## Taste · 3.5/5
+It was drizzling when I walked into Half-ton Brewing around six. The tables were already booked, so I took a seat at the bar. It was a little shallow for my legs, but I liked the room. Take out the furniture and you could almost mistake it for a brutalist art museum. There’s concrete everywhere, softened by wood on the walls and oak and stone countertops. Even the faded steel jars holding the utensils looked like something you’d find on an old sailing ship.
 
-I had slow-cooked Texas-style beef brisket, served in slices with creamy hummus, juicy red and yellow tomatoes, and a little coriander. There were also these thin, crispy strands that I think might have been shrimp.
+<figure class="photo-placeholder"><figcaption>Photo to come · Brisket plate</figcaption></figure>
 
-The brisket was tender and juicy. The sauce coating it was creamy and a little sweet, with some edamame that I really liked. The best bite was the brisket with a tomato. The acidity balanced the sweetness of the sauce. I usually wouldn’t eat coriander on its own, but lightly dressed with olive oil, it tasted great even by itself.
+I ordered the slow-cooked Texas-style brisket. It came sliced with creamy hummus, juicy red and yellow tomatoes, and a little coriander. There were also these thin, crispy strands that I think might have been shrimp. The beef was tender and juicy, and the sauce was creamy and slightly sweet, with some edamame in it. The best bite was the brisket and tomato together. The acidity balanced the sweetness. I usually wouldn’t eat coriander by itself, but this was lightly dressed with olive oil and tasted great on its own.
 
-I also had a baked quesadilla with cheddar, onion, and a little coriander inside, plus some mozzarella on top. It was crispy outside and juicy inside.
+<figure class="photo-placeholder"><figcaption>Photo to come · Quesadilla</figcaption></figure>
 
-To wash it all down, I had Raise a Toast, their house-brewed American pale ale at 4% ABV. It smelled slightly sweet and floral. It tasted crisp, refreshing, and a little bitter, and it went really well with the brisket. The beer was a highlight. The food was decent and mostly lived up to my expectations.
+I had a baked quesadilla on the side, with cheddar, onion, and coriander inside and a little mozzarella on top. It was crispy outside and juicy inside. To wash it down, I went for Raise a Toast, their house-brewed American pale ale at 4% ABV. It smelled slightly sweet and floral, but tasted crisp and a little bitter. It went really well with the brisket. The beer was the highlight for me.
 
-## Atmosphere · 4/5
+By seven, the room was filling up, and it was packed and a little noisy by the time I finished. The staff were friendly and happy to help. I’d planned to finish with an espresso, but they’d run out. Overall, it was a decent meal that mostly lived up to my expectations.
 
-Half-ton is in Brewtown, a walkable block of food and entertainment by the Snow Brewery. It has a quaint, rustic American brewery feel with a modern Asian twist. There’s concrete everywhere, wood on the walls, and oak and stone countertops. Take out the furniture and you could almost mistake it for a brutalist art museum. I liked the faded steel utensil jars, the kind you might see on an old sailing ship. It was drizzling a little when I came in, which added to the mood.
+<div class="review-ratings">
 
-There’s indoor and outdoor seating. I arrived around six and the tables were already booked, so I sat at the bar. It was a little shallow, so there wasn’t much room for my legs. It got busier around seven, and by the time I was finishing up, the whole place was packed and a little noisy.
+**Taste · 3.5/5**
 
-## Service · 4.5/5
+**Atmosphere · 4/5**
 
-The staff were friendly and happy to help. I was going to finish with an espresso, but they’d run out.
+**Service · 4.5/5**
+
+</div>

@@ -4,7 +4,7 @@ import {readFile} from 'node:fs/promises';
 
 test('homepage has bio, region sections and both review cards', async()=>{
  const h=await readFile('dist/index.html','utf8');
- for(const text of ['I’m Felix.','id="china"','href="us.html"','href="europe.html"','🇨🇳','🇺🇸','🇪🇺','Brisket in Shenzhen','November 2026','Brewtown, Shenzhen, China','reviews/china/half-ton.html']) assert.ok(h.includes(text),text);
+ for(const text of ['I’m Felix.','id="china"','href="us.html"','href="europe.html"','🇨🇳','🇺🇸','🇪🇺','Brisket and a Pale Ale at Half-ton','November 2026','Brewtown, Shenzhen, China','reviews/china/half-ton.html']) assert.ok(h.includes(text),text);
  assert.equal((h.match(/class="card"/g)||[]).length,2);
  assert.ok(h.includes('reviews/china/ten-steakhouse.html'));
  assert.ok(h.indexOf('I’m Felix.')<h.indexOf('id="china"'));
@@ -12,6 +12,14 @@ test('homepage has bio, region sections and both review cards', async()=>{
  assert.ok(!/https?:\/\//.test(h));
  assert.equal((h.match(/role="tabpanel"/g)||[]).length,3);
  assert.equal((h.match(/<button type="button" role="tab"/g)||[]).length,3);
+});
+test('articles contain labeled placeholders and final ratings', async()=>{
+ for(const [slug,labels] of [['half-ton',['Brisket plate','Quesadilla']],['ten-steakhouse',['Mushroom soup','Caesar salad','Whole Beef Wellington','Cut-open Wellington','Restaurant interior','Restaurant exterior']]]) {
+  const h=await readFile(`dist/reviews/china/${slug}.html`,'utf8');
+  assert.equal((h.match(/<figure class="photo-placeholder">/g)||[]).length,labels.length);
+  for(const label of labels) assert.ok(h.includes(`Photo to come · ${label}`));
+  assert.ok(h.lastIndexOf('<div class="review-ratings">')>h.lastIndexOf('<figure'));
+ }
 });
 test('TEN review preserves the approved article and ratings', async()=>{
  const h=await readFile('dist/reviews/china/ten-steakhouse.html','utf8');

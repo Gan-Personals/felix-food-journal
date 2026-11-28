@@ -1,4 +1,11 @@
 /* Navigation-first regional layout. Kept separate for easy review. */
+.prose{display:flow-root}
+.photo-placeholder{float:right;clear:right;width:42%;min-height:150px;margin:8px 0 20px 26px;padding:22px;border:1px dashed var(--muted);background:#e7e9dd;display:flex;align-items:center;justify-content:center;text-align:center}
+.photo-placeholder figcaption{font:13px/1.5 Arial,sans-serif;color:var(--muted)}
+.photo-pair{float:right;clear:right;width:42%;margin:8px 0 20px 26px}
+.photo-pair .photo-placeholder{float:none;width:100%;margin:0 0 12px;min-height:120px}
+.review-ratings{clear:both;padding-top:16px}
+@media(max-width:650px){.photo-placeholder,.photo-pair{float:none;width:100%;margin:20px 0}.photo-placeholder{min-height:140px}.photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.photo-pair .photo-placeholder{margin:0;padding:14px}}
 [hidden]{display:none!important}
 .region-nav button{font:700 24px Arial,sans-serif;display:flex;align-items:center;justify-content:center;gap:12px;padding:19px 10px;border:1px solid #aeb9aa;border-radius:4px;background:#e7e9dd;color:inherit;cursor:pointer}
 .region-nav button[aria-selected=true]{background:#243f32;color:#f4f0e7;border-color:#243f32}
