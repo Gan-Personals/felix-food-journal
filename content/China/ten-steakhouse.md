@@ -43,6 +43,6 @@ I finished with an espresso, which cleared my palate. The Wellington was about 1
 <div class="rating-row"><span>Service</span><span aria-hidden="true">·</span><span>4.5/5</span></div>
 <div class="rating-row"><span>Price</span><span aria-hidden="true">·</span><span>Medium-high for the area</span></div>
 <div class="rating-row"><span>Bang for buck</span><span aria-hidden="true">·</span><span>High</span></div>
-<p class="rating-note">The woman who looked after my table was kind and respectful, and the food came out quickly.</p>
+<p class="rating-note">Food arrived promptly, with barely a moment of waiting. Service was attentive and respectful. The Beef Wellington is top-tier by China standards, but the dining room was overpacked and a too noisy. Would definitely come back for the food, though perhaps for an outdoor seat overlooking the mall.</p>
 
 </div>
