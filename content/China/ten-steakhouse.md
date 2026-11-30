@@ -44,6 +44,6 @@ I finished with an espresso, which cleared my palate. The Wellington was about 1
 
 **Price: Medium-high for the area**
 
-**Value: High**
+**Bang for buck: High**
 
 </div>

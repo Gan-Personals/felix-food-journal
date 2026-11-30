@@ -28,4 +28,8 @@ By seven, the room was filling up, and it was packed and a little noisy by the t
 
 **Service · 4.5/5**
 
+**Price: Medium**
+
+**Bang for buck: Medium**
+
 </div>
