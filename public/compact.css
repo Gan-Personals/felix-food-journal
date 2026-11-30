@@ -7,6 +7,7 @@
 .review-ratings{clear:both;display:flow-root;width:100%;max-width:460px;margin:28px 0 0;padding:16px 20px;border:2px solid var(--ink);border-radius:4px;background:#e7e9dd;font:14px/1.5 Arial,sans-serif}
 .review-ratings p{margin:0 0 6px}
 .review-ratings p:last-child{margin-bottom:0}
+.ratings-header{margin:-16px -20px 12px;padding:10px 20px;background:var(--ink);color:var(--paper);font:700 15px/1.4 Arial,sans-serif;letter-spacing:.3px}
 @media(max-width:650px){.photo-placeholder,.photo-pair{float:none;width:100%;margin:20px 0}.photo-placeholder{min-height:140px}.photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.photo-pair .photo-placeholder{margin:0;padding:14px}}
 [hidden]{display:none!important}
 .region-nav button{font:700 24px Arial,sans-serif;display:flex;align-items:center;justify-content:center;gap:12px;padding:19px 10px;border:1px solid #aeb9aa;border-radius:4px;background:#e7e9dd;color:inherit;cursor:pointer}

@@ -22,6 +22,8 @@ By seven, the room was filling up, and it was packed and a little noisy by the t
 
 <div class="review-ratings">
 
+<div class="ratings-header">Penguin Ratings</div>
+
 **Taste · 3.5/5**
 
 **Atmosphere · 4/5**

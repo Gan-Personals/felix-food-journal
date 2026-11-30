@@ -19,6 +19,7 @@ test('articles contain labeled placeholders and final ratings', async()=>{
   assert.equal((h.match(/<figure class="photo-placeholder">/g)||[]).length,labels.length);
   for(const label of labels) assert.ok(h.includes(`Photo to come · ${label}`));
   assert.ok(h.lastIndexOf('<div class="review-ratings">')>h.lastIndexOf('<figure'));
+  assert.ok(h.includes('<div class="ratings-header">Penguin Ratings</div>'));
  }
 });
 test('TEN review preserves the approved article and ratings', async()=>{

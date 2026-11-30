@@ -36,6 +36,8 @@ I finished with an espresso, which cleared my palate. The Wellington was about 1
 
 <div class="review-ratings">
 
+<div class="ratings-header">Penguin Ratings</div>
+
 **Taste: 4.8/5**
 
 **Atmosphere: 3.5/5**
