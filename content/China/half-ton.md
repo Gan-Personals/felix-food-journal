@@ -29,5 +29,6 @@ By seven, the room was filling up, and it was packed and a little noisy by the t
 <div class="rating-row"><span>Service</span><span aria-hidden="true">·</span><span>4.5/5</span></div>
 <div class="rating-row"><span>Price</span><span aria-hidden="true">·</span><span>Medium</span></div>
 <div class="rating-row"><span>Bang for buck</span><span aria-hidden="true">·</span><span>Medium</span></div>
+<p class="rating-note">A rare find for smoked brisket in Shenzhen, with an interior-decor to match. Service was warm and speedy, but the food was fairly standard and the prices a little higher than expected. Guess you’re paying partly for the ambience.</p>
 
 </div>
