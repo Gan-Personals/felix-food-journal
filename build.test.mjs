@@ -5,7 +5,7 @@ import {readFile} from 'node:fs/promises';
 test('homepage has bio, region sections and both review cards', async()=>{
  const h=await readFile('dist/index.html','utf8');
  for(const text of ['The world can wait, for dinner is served. Rambles of a peckish penguin in pursuit of a good bite.','id="china"','href="us.html"','href="europe.html"','🇨🇳','🇺🇸','🇪🇺','Brisket and a Pale Ale at Half-ton','November 2026','Brewtown, Shenzhen, China','reviews/china/half-ton.html']) assert.ok(h.includes(text),text);
- assert.equal((h.match(/class="card"/g)||[]).length,2);
+ assert.equal((h.match(/class="card"/g)||[]).length,3);
  assert.ok(h.includes('reviews/china/ten-steakhouse.html'));
  assert.ok(h.indexOf('The world can wait,')<h.indexOf('id="china"'));
  assert.ok(!/felix/i.test(h));
