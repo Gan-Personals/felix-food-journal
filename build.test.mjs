@@ -23,7 +23,7 @@ test('articles contain labeled placeholders and final ratings', async()=>{
  }
 });
 test('TEN review preserves the approved article and ratings', async()=>{
- const h=await readFile('dist/reviews/china/ten-steakhouse.html','utf8');
+ const h=(await readFile('dist/reviews/china/ten-steakhouse.html','utf8')).replace(/<span[^>]*>|<\/span>/g,'').replace(/·/g,': ');
  for(const text of ['I came to TEN. Steakhouse for the Beef Wellington','Houhai, Shenzhen, China','Glenfiddich 18','188 RMB','just under 300 RMB','50% more','Taste: 4.8/5','Atmosphere: 3.5/5','Service: 4.5/5','Price: Medium-high for the area','Bang for buck: High','no venue photograph supplied']) assert.ok(h.includes(text),text);
 });
 test('regions open separately rather than stacking sections', async()=>{
@@ -35,7 +35,7 @@ test('regions open separately rather than stacking sections', async()=>{
  }
 });
 test('review retains original content, ratings and offline navigation', async()=>{
- const h=await readFile('dist/reviews/china/half-ton.html','utf8');
- for(const text of ['Taste · 3.5/5','Atmosphere · 4/5','Service · 4.5/5','Price: Medium','Bang for buck: Medium','might have been shrimp','they’d run out.','../../index.html']) assert.ok(h.includes(text),text);
+ const h=(await readFile('dist/reviews/china/half-ton.html','utf8')).replace(/<span[^>]*>|<\/span>/g,'').replace(/·/g,': ');
+ for(const text of ['Taste: 3.5/5','Atmosphere: 4/5','Service: 4.5/5','Price: Medium','Bang for buck: Medium','might have been shrimp','they’d run out.','../../index.html']) assert.ok(h.includes(text),text);
  assert.ok(h.includes('noindex,nofollow,noarchive'));
 });

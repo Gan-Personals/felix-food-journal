@@ -38,14 +38,11 @@ I finished with an espresso, which cleared my palate. The Wellington was about 1
 
 <div class="ratings-header">Penguin Ratings</div>
 
-**Taste: 4.8/5**
-
-**Atmosphere: 3.5/5**
-
-**Service: 4.5/5**. The woman who looked after my table was kind and respectful, and the food came out quickly.
-
-**Price: Medium-high for the area**
-
-**Bang for buck: High**
+<div class="rating-row"><span>Taste</span><span aria-hidden="true">·</span><span>4.8/5</span></div>
+<div class="rating-row"><span>Atmosphere</span><span aria-hidden="true">·</span><span>3.5/5</span></div>
+<div class="rating-row"><span>Service</span><span aria-hidden="true">·</span><span>4.5/5</span></div>
+<div class="rating-row"><span>Price</span><span aria-hidden="true">·</span><span>Medium-high for the area</span></div>
+<div class="rating-row"><span>Bang for buck</span><span aria-hidden="true">·</span><span>High</span></div>
+<p class="rating-note">The woman who looked after my table was kind and respectful, and the food came out quickly.</p>
 
 </div>

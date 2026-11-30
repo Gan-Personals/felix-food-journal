@@ -4,7 +4,11 @@
 .photo-placeholder figcaption{font:13px/1.5 Arial,sans-serif;color:var(--muted)}
 .photo-pair{float:right;clear:right;width:42%;margin:8px 0 20px 26px}
 .photo-pair .photo-placeholder{float:none;width:100%;margin:0 0 12px;min-height:120px}
-.review-ratings{clear:both;display:flow-root;width:100%;max-width:460px;margin:28px 0 0;padding:16px 20px;border:2px solid var(--ink);border-radius:4px;background:#e7e9dd;font:14px/1.5 Arial,sans-serif}
+.review-ratings{clear:both;display:flow-root;width:100%;max-width:460px;margin:28px auto 0;padding:16px 20px;border:2px solid var(--ink);border-radius:4px;background:#e7e9dd;font:14px/1.5 Arial,sans-serif;text-align:center}
+.rating-row{display:grid;grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr);align-items:baseline;gap:6px;margin:6px 0;font-weight:700}
+.rating-row>span:first-child{text-align:right}
+.rating-row>span:last-child{text-align:left;overflow-wrap:anywhere}
+.review-ratings .rating-note{margin:14px 0 0;font-size:12px;font-weight:400;text-align:center}
 .review-ratings p{margin:0 0 6px}
 .review-ratings p:last-child{margin-bottom:0}
 .ratings-header{margin:-16px -20px 12px;padding:10px 20px;background:var(--ink);color:var(--paper);font:700 15px/1.4 Arial,sans-serif;letter-spacing:.3px}

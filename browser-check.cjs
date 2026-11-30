@@ -30,12 +30,23 @@ const path=require('node:path');
    assert.equal(await page.locator('#china .card').count(),2);
    await page.locator('a.card[href="reviews/china/ten-steakhouse.html"]').click();
    assert.equal(await page.locator('h1').textContent(),'I came to TEN. Steakhouse for the Beef Wellington');
-   assert.ok((await page.locator('.prose').textContent()).includes('Taste: 4.8/5'));
+   assert.ok((await page.locator('.rating-row').first().textContent()).includes('Taste·4.8/5'));
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
    assert.equal(await page.locator('.photo-placeholder').count(),6);
    await page.goto(new URL('reviews/china/half-ton.html',initialUrl).href);
    assert.equal(await page.locator('h1').textContent(),'Brisket and a Pale Ale at Half-ton');
    assert.equal(await page.locator('.photo-placeholder').count(),2);
+   for (const slug of ['half-ton','ten-steakhouse']) {
+    await page.goto(new URL(`reviews/china/${slug}.html`,initialUrl).href);
+    const layout=await page.evaluate(()=>{
+     const c=document.querySelector('.review-ratings').getBoundingClientRect();
+     const p=document.querySelector('.prose').getBoundingClientRect();
+     return {card:c.x+c.width/2,parent:p.x+p.width/2,dots:[...document.querySelectorAll('.rating-row>span:nth-child(2)')].map(e=>{const r=e.getBoundingClientRect();return r.x+r.width/2})};
+    });
+    assert.ok(Math.abs(layout.card-layout.parent)<1);
+    assert.equal(layout.dots.length,5);
+    for(const x of layout.dots) assert.ok(Math.abs(x-layout.card)<1);
+   }
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
    console.log(`PASS ${width}px: all tabs, keyboard, no requests/navigation, same document, no overflow`);
    await page.close();

@@ -24,14 +24,10 @@ By seven, the room was filling up, and it was packed and a little noisy by the t
 
 <div class="ratings-header">Penguin Ratings</div>
 
-**Taste · 3.5/5**
-
-**Atmosphere · 4/5**
-
-**Service · 4.5/5**
-
-**Price: Medium**
-
-**Bang for buck: Medium**
+<div class="rating-row"><span>Taste</span><span aria-hidden="true">·</span><span>3.5/5</span></div>
+<div class="rating-row"><span>Atmosphere</span><span aria-hidden="true">·</span><span>4/5</span></div>
+<div class="rating-row"><span>Service</span><span aria-hidden="true">·</span><span>4.5/5</span></div>
+<div class="rating-row"><span>Price</span><span aria-hidden="true">·</span><span>Medium</span></div>
+<div class="rating-row"><span>Bang for buck</span><span aria-hidden="true">·</span><span>Medium</span></div>
 
 </div>
