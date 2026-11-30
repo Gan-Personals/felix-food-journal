@@ -45,7 +45,7 @@ for (const region of regions) {
   }
   sections.push(`<section id="${slug(region)}"><div class="section-head"><h2>${escape(region)}</h2><span>${cards.length} ${cards.length===1?'review':'reviews'}</span></div><div class="cards">${cards.join('') || '<p class="empty">No reviews yet. A seat saved for the next trip.</p>'}</div></section>`);
 }
-const intro = `<div class="intro compact-intro"><p class="eyebrow">A PERSONAL FOOD JOURNAL</p><h1>Good meals. Honest notes.</h1><p>I’m Penguin. I write about what I eat, how it tastes, and what it feels like to be there.</p></div>`;
+const intro = `<div class="intro compact-intro"><p class="eyebrow">A PERSONAL FOOD JOURNAL</p><h1>Good meals. Honest notes.</h1><p>The world can wait, for dinner is served. Rambles of a peckish penguin in pursuit of a good bite.</p></div>`;
 for (const [index,region] of regions.entries()) {
   await writeFile(`dist/${slug(region)}.html`,page(region,`${intro}${navigation(region)}${sections[index]}`,'index.html'));
 }
