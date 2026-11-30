@@ -3,10 +3,12 @@ title: "Itaru 食堂: Eel and rice above Shenzhen"
 subtitle: "A quiet terrace, candle-warmed eel rice, and a little room to breathe."
 region: "China"
 location: "Shenzhen, China"
-date: "November 2026"
+date: "December 2026"
 cover: "images/itaru-placeholder.svg"
 cover_alt: "Typographic Itaru cover placeholder; no venue photograph supplied"
 ---
+
+It’s December in Shenzhen, it’s around 20°C, and it feels wonderful out. That’s subtropical weather for you.
 
 On the second floor of the Transsion building, there’s a little Japanese-inspired set-meal place I keep bringing friends back to. Itaru is half indoors, half out, with a breeze that seems to find its way down the corridor every time I visit. From the planted terrace, I could see DJI’s Castle in the Sky and the TP-Link building lit up across the way. Inside, olive-green tables, pale wood, dark terrazzo-style flooring and a little Christmas garland made the room feel warm without trying too hard. Even with people around, it was quiet enough to hear the person across from me.
 
