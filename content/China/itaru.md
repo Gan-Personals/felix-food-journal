@@ -2,7 +2,7 @@
 title: "Itaru 食堂: Eel and rice above Shenzhen"
 subtitle: "A quiet terrace, candle-warmed eel rice, and a little room to breathe."
 region: "China"
-location: "Shenzhen, China"
+location: "2F, Transsion Building (传音大厦 / T33), Xili, Nanshan, Shenzhen."
 date: "December 2026"
 cover: "images/itaru-placeholder.svg"
 cover_alt: "Typographic Itaru cover placeholder; no venue photograph supplied"
