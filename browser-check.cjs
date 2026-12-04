@@ -11,6 +11,14 @@ const path=require('node:path');
    await page.goto(process.env.TEST_URL || pathToFileURL(path.resolve('dist/index.html')).href);
    await page.evaluate(()=>window.documentIdentity='original-document');
    const initialUrl=page.url();let requests=0,navigations=0;
+   const tagline=await page.locator('.compact-intro>p:last-child').evaluate(p=>{
+    const range=document.createRange();range.selectNodeContents(p);
+    return {text:p.textContent,lines:range.getClientRects().length,size:getComputedStyle(p).fontSize};
+   });
+   assert.equal(tagline.text,'The world can wait, for dinner is served. Rambles of a peckish penguin in pursuit of a good bite.');
+   assert.equal(tagline.size,'16px');
+   if(width===1440) assert.equal(tagline.lines,1);
+   else assert.ok(tagline.lines>1);
    page.on('request',()=>requests++);
    page.on('framenavigated',()=>navigations++);
    for(const id of ['us','europe','china']) {
