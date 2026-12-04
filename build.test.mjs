@@ -5,11 +5,13 @@ import {readFile} from 'node:fs/promises';
 test('published routes omit draft banner; renderer retains draft default', async()=>{
  for(const route of ['index','china','us','europe','reviews/china/half-ton','reviews/china/ten-steakhouse','reviews/china/itaru','reviews/china/onionio']) {
   assert.ok(!(await readFile(`dist/${route}.html`,'utf8')).includes('PRIVATE DRAFT · UNPUBLISHED'));
+  assert.ok(!(await readFile(`dist/${route}.html`,'utf8')).includes('Working title'));
  }
  const source=await readFile('build.mjs','utf8');
  const render=source.slice(source.indexOf('function page('),source.indexOf('// Region folders'));
  const page=new Function('escape','css',`${render}; return page;`)(s=>s,'');
  assert.ok(page('Draft','Body','index.html').includes('PRIVATE DRAFT · UNPUBLISHED'));
+ assert.ok(page('Draft','Body','index.html').includes('Working title'));
  assert.ok(!page('Published','Body','index.html',false).includes('PRIVATE DRAFT · UNPUBLISHED'));
 });
 

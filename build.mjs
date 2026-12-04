@@ -7,7 +7,7 @@ const escape = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;',
 const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const css = await readFile('public/style.css', 'utf8') + '\n' + await readFile('public/compact.css', 'utf8');
 function page(title, body, home, draft = true) {
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>${escape(title)} — Penguin, at the table.</title><style>${css}</style></head><body>${draft ? '<div class="private">PRIVATE DRAFT · UNPUBLISHED</div>' : ''}<div class="shell"><header><a class="brand" href="${home}">Penguin, <em>at the table.</em></a><a href="${home}">All reviews</a></header><main>${body}</main><footer>Penguin, at the table. · Working title · 2026</footer></div></body></html>`;
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>${escape(title)} — Penguin, at the table.</title><style>${css}</style></head><body>${draft ? '<div class="private">PRIVATE DRAFT · UNPUBLISHED</div>' : ''}<div class="shell"><header><a class="brand" href="${home}">Penguin, <em>at the table.</em></a><a href="${home}">All reviews</a></header><main>${body}</main><footer>Penguin, at the table.${draft ? ' · Working title' : ''} · 2026</footer></div></body></html>`;
 }
 
 // Region folders determine sections; metadata never moves a post elsewhere.
