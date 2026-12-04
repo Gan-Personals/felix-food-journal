@@ -1,5 +1,9 @@
 /* Navigation-first regional layout. Kept separate for easy review. */
 .prose{display:flow-root}
+.onionio-photo{margin:24px 0;text-align:center}
+.onionio-photo img{display:block;width:100%;height:auto;max-height:650px;object-fit:contain;margin:auto}
+.post-cover[alt^="Octopus and cabbage"]{max-height:650px;object-fit:contain}
+.card img[alt^="Octopus and cabbage"]{object-position:50% 68%}
 .photo-placeholder{float:right;clear:right;width:42%;min-height:150px;margin:8px 0 20px 26px;padding:22px;border:1px dashed var(--muted);background:#e7e9dd;display:flex;align-items:center;justify-content:center;text-align:center}
 .photo-placeholder figcaption{font:13px/1.5 Arial,sans-serif;color:var(--muted)}
 .photo-pair{float:right;clear:right;width:42%;margin:8px 0 20px 26px}

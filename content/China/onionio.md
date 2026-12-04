@@ -2,15 +2,21 @@
 title: "Onionio: A garden lunch, with the city still in earshot"
 subtitle: "Peppered veal, smoky sauce and a French-inspired room on a warm Shenzhen Friday."
 region: "China"
-location: "Shenzhen, China"
+location: "Bao’an Daqianli, Shenzhen, China"
 date: "December 2026"
-cover: "images/onionio-placeholder.svg"
-cover_alt: "Typographic Onionio cover placeholder; no restaurant photograph supplied"
+cover: "images/onionio-meal.jpeg"
+cover_alt: "Octopus and cabbage in pepper sauce, pasta and orange juice on a wooden table at Onionio"
 ---
 
 December ought to feel like winter, but it was 26°C on an overcast Friday in Shenzhen. I took it as an invitation to go for a walk, then stopped at Onionio around noon for brunch.
 
+<figure class="onionio-photo"><img src="../../images/onionio-exterior.jpeg" alt="Onionio’s glass-fronted entrance, cream parasol and potted plants beside Christmas trees" width="1500" height="1125" loading="lazy"></figure>
+
 Inside, warm strip lighting and a candle-style chandelier softened the cool white light outside. A glass-paneled wooden arch, fresh flowers and wood furniture gave the room its French-garden character. There were paintings and a few busts, and my ceramic plate had a ribbon-like border. It was a pleasant setting to settle into, with enough little details to catch my eye without demanding attention.
+
+<figure class="onionio-photo"><img src="../../images/onionio-dining-room.jpeg" alt="Wooden tables and chairs beside Onionio’s open counter, hanging decorations and chalkboard menus" width="1198" height="1152" loading="lazy"></figure>
+
+<figure class="onionio-photo"><img src="../../images/onionio-place-setting.jpeg" alt="Onionio plate and folded napkin on a blue illustrated placemat with stainless cutlery and a water glass" width="1125" height="1500" loading="lazy"></figure>
 
 The spaghetti with peppered veal arrived first, alongside freshly squeezed orange juice. The sauce was creamy, flecked with black pepper and little red pepper flakes, with small pieces of mushroom and crunchy green strands I couldn’t quite identify. The veal was tender, its soft fibers easy to pull apart. At first, the heat was pleasantly warming; as I kept eating, it began to crowd out the subtler flavors. The juice was zesty and welcome between bites.
 
