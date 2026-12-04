@@ -2,6 +2,17 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 
+test('published routes omit draft banner; renderer retains draft default', async()=>{
+ for(const route of ['index','china','us','europe','reviews/china/half-ton','reviews/china/ten-steakhouse','reviews/china/itaru','reviews/china/onionio']) {
+  assert.ok(!(await readFile(`dist/${route}.html`,'utf8')).includes('PRIVATE DRAFT · UNPUBLISHED'));
+ }
+ const source=await readFile('build.mjs','utf8');
+ const render=source.slice(source.indexOf('function page('),source.indexOf('// Region folders'));
+ const page=new Function('escape','css',`${render}; return page;`)(s=>s,'');
+ assert.ok(page('Draft','Body','index.html').includes('PRIVATE DRAFT · UNPUBLISHED'));
+ assert.ok(!page('Published','Body','index.html',false).includes('PRIVATE DRAFT · UNPUBLISHED'));
+});
+
 test('homepage has bio, region sections and both review cards', async()=>{
  const h=await readFile('dist/index.html','utf8');
  for(const text of ['The world can wait, for dinner is served. Rambles of a peckish penguin in pursuit of a good bite.','id="china"','href="us.html"','href="europe.html"','🇨🇳','🇺🇸','🇪🇺','Brisket and a Pale Ale at Half-ton','November 2026','Brewtown, Shenzhen, China','reviews/china/half-ton.html']) assert.ok(h.includes(text),text);
