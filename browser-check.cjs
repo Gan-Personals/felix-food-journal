@@ -21,7 +21,7 @@ const path=require('node:path');
    else assert.ok(tagline.lines>1);
    page.on('request',()=>requests++);
    page.on('framenavigated',()=>navigations++);
-   for(const id of ['us','europe','china']) {
+   for(const id of ['us','europe','unspecified','china']) {
     await page.locator(`#tab-${id}`).click();
     assert.deepEqual(await page.locator('[role="tabpanel"]:visible').evaluateAll(nodes=>nodes.map(n=>n.id)),[id]);
     assert.equal(await page.locator(`#tab-${id}`).getAttribute('aria-selected'),'true');
@@ -36,6 +36,16 @@ const path=require('node:path');
    assert.equal(requests,0);assert.equal(navigations,0);
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
    assert.equal(await page.locator('#china .card').count(),4);
+   await page.locator('#tab-unspecified').click();
+   await page.locator('a.card[href="reviews/unspecified/gentle-pasta.html"]').click();
+   assert.equal(await page.locator('.square-placeholder').count(),3);
+   for(const box of await page.locator('.square-placeholder').all()) {
+    const r=await box.boundingBox();assert.ok(Math.abs(r.width-r.height)<1);
+   }
+   assert.ok((await page.locator('.prose').textContent()).includes('My belly didn’t like it as much as I liked the deal.'));
+   assert.equal(await page.locator('.private').count(),0);
+   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+   await page.goto(initialUrl);
    const mealCover=page.locator('a.card[href="reviews/china/onionio.html"] img');
    assert.ok(await mealCover.evaluate(i=>i.complete&&i.naturalWidth>0&&i.src.startsWith('data:image/jpeg;')));
    await page.locator('a.card[href="reviews/china/ten-steakhouse.html"]').click();

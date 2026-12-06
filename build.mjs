@@ -18,7 +18,7 @@ await mkdir('dist', {recursive:true});
 await cp('public/images', 'dist/images', {recursive:true});
 const sections = [];
 // Only reviews already approved and published lose the draft banner.
-const publishedReviews = new Set(['china/half-ton', 'china/ten-steakhouse', 'china/itaru', 'china/onionio']);
+const publishedReviews = new Set(['china/half-ton', 'china/ten-steakhouse', 'china/itaru', 'china/onionio', 'unspecified/gentle-pasta']);
 const flags = {China:'🇨🇳', US:'🇺🇸', Europe:'🇪🇺'};
 function navigation(active, prefix='') {
   return `<nav class="region-nav" aria-label="Browse by region">${regions.map(r=>`<a href="${prefix}${slug(r)}.html" ${r===active?'aria-current="page"':''}><span aria-hidden="true">${flags[r] || '🌍'}</span> ${escape(r)}</a>`).join('')}</nav>`;
