@@ -18,7 +18,7 @@ test('published routes omit draft banner; renderer retains draft default', async
 test('homepage has bio, region sections and both review cards', async()=>{
  const h=await readFile('dist/index.html','utf8');
  for(const text of ['The world can wait, for dinner is served. Rambles of a peckish penguin in pursuit of a good bite.','id="china"','href="us.html"','href="europe.html"','🇨🇳','🇺🇸','🇪🇺','Brisket and a Pale Ale at Half-ton','November 2026','Brewtown, Shenzhen, China','reviews/china/half-ton.html']) assert.ok(h.includes(text),text);
- assert.equal((h.match(/class="card"/g)||[]).length,5);
+ assert.equal((h.match(/class="card"/g)||[]).length,6);
  assert.ok(h.includes('reviews/china/ten-steakhouse.html'));
  assert.ok(h.indexOf('The world can wait,')<h.indexOf('id="china"'));
  assert.ok(!/felix/i.test(h));
@@ -26,6 +26,14 @@ test('homepage has bio, region sections and both review cards', async()=>{
  assert.ok(!/https?:\/\//.test(h));
  assert.equal((h.match(/role="tabpanel"/g)||[]).length,4);
  assert.equal((h.match(/<button type="button" role="tab"/g)||[]).length,4);
+});
+test('LON Food has only approved ratings, unspecified location and index links', async()=>{
+ const h=await readFile('dist/reviews/unspecified/lon-food.html','utf8');
+ for(const text of ['LON Food','Location not specified','December 9, 2026','2.5/5','¥158 for the hot pot only','Your body will thank you. Your taste buds will not.']) assert.ok(h.includes(text),text);
+ assert.equal((h.match(/class="rating-row"/g)||[]).length,2);
+ assert.equal((h.match(/class="photo-placeholder square-placeholder"/g)||[]).length,3);
+ assert.ok(!h.includes('PRIVATE DRAFT · UNPUBLISHED'));
+ for(const route of ['index','unspecified']) assert.ok((await readFile(`dist/${route}.html`,'utf8')).includes('href="reviews/unspecified/lon-food.html"'));
 });
 test('articles contain labeled placeholders and final ratings', async()=>{
  for(const [slug,labels] of [['half-ton',['Brisket plate','Quesadilla']],['ten-steakhouse',['Mushroom soup','Caesar salad','Whole Beef Wellington','Cut-open Wellington','Restaurant interior','Restaurant exterior']]]) {
