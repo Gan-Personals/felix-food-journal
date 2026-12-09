@@ -27,7 +27,8 @@ I did leave feeling light, which is more than I can say for some hot pots. If yo
 <div class="ratings-header">Penguin Ratings</div>
 
 <div class="rating-row"><span>Taste</span><span aria-hidden="true">·</span><span>2.5/5</span></div>
-<div class="rating-row"><span>Price</span><span aria-hidden="true">·</span><span>¥158 for the hot pot only</span></div>
+<div class="rating-row"><span>Price</span><span aria-hidden="true">·</span><span>High (¥158 for the pork hot pot alone)</span></div>
+<div class="rating-row"><span>Bang for buck</span><span aria-hidden="true">·</span><span>Low</span></div>
 <p class="rating-note">Fall-off-the-bone ribs and a lovely night outside. At ¥158, I wanted a broth with a little more to say.</p>
 
 </div>

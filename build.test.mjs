@@ -29,8 +29,9 @@ test('homepage has bio, region sections and both review cards', async()=>{
 });
 test('LON Food has only approved ratings, unspecified location and index links', async()=>{
  const h=await readFile('dist/reviews/unspecified/lon-food.html','utf8');
- for(const text of ['LON Food','Location not specified','December 9, 2026','2.5/5','¥158 for the hot pot only','Your body will thank you. Your taste buds will not.']) assert.ok(h.includes(text),text);
- assert.equal((h.match(/class="rating-row"/g)||[]).length,2);
+ for(const text of ['LON Food','Location not specified','December 9, 2026','2.5/5','High (¥158 for the pork hot pot alone)','<span>Bang for buck</span>','<span>Low</span>','Your body will thank you. Your taste buds will not.']) assert.ok(h.includes(text),text);
+ assert.equal((h.match(/class="rating-row"/g)||[]).length,3);
+ assert.ok(!h.includes('<span>Service</span>') && !h.includes('<span>Atmosphere</span>'));
  assert.equal((h.match(/class="photo-placeholder square-placeholder"/g)||[]).length,3);
  assert.ok(!h.includes('PRIVATE DRAFT · UNPUBLISHED'));
  for(const route of ['index','unspecified']) assert.ok((await readFile(`dist/${route}.html`,'utf8')).includes('href="reviews/unspecified/lon-food.html"'));
