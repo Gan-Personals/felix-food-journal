@@ -2,7 +2,7 @@
 title: "Gentle Pasta: A breeze, crab roe, and a little too much of a good thing"
 subtitle: "Crab roe pasta, a few drops of vinegar, and a meal that kept growing."
 region: "Unspecified"
-location: "Location not specified"
+location: "Brewtown, Shenzhen, China"
 date: "Date not specified"
 cover: "images/gentle-pasta-placeholder.svg"
 cover_alt: "Gentle Pasta typographic placeholder; no photograph supplied"
