@@ -1,8 +1,8 @@
 ---
 title: "I came to TEN. Steakhouse for the Beef Wellington"
-subtitle: "A table for one in Houhai, crisp pastry, and a Wellington worth coming back for."
+subtitle: "A table for one in Qianhai, crisp pastry, and a Wellington worth coming back for."
 region: "China"
-location: "Houhai, Shenzhen, China"
+location: "Qianhai, Shenzhen, China"
 date: "November 2026"
 cover: "images/ten-steakhouse-placeholder.svg"
 cover_alt: "Typographic TEN. Steakhouse cover placeholder; no venue photograph supplied"
@@ -10,7 +10,7 @@ cover_alt: "Typographic TEN. Steakhouse cover placeholder; no venue photograph s
 
 <figure class="photo-placeholder"><figcaption>Photo to come · Restaurant exterior</figcaption></figure>
 
-It had been a long Saturday of travel, work, and a big tech exhibition in Shenzhen. By the end of it I wanted some time to myself, and I wanted a beef Wellington. That’s how I ended up at TEN. Steakhouse in Houhai, at a table for one by the window, with Christmas lights hanging outside.
+It had been a long Saturday of travel, work, and a big tech exhibition in Shenzhen. By the end of it I wanted some time to myself, and I wanted a beef Wellington. That’s how I ended up at TEN. Steakhouse in Qianhai, at a table for one by the window, with Christmas lights hanging outside.
 
 I called around five to order the Wellington because it takes 30 to 40 minutes to prepare. By the time I walked in at six, people were already lining up. The staff took my order over the phone without asking me to pay first, and I was glad I’d called. A few tables nearby were still waiting for their first dishes while mine were already coming out.
 
