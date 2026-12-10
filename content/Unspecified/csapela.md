@@ -2,7 +2,7 @@
 title: "CSAPELA: The raspberry loaf that took over dinner"
 subtitle: "A seat by the open doors, and raspberry loaf worth saving for the clams."
 region: "Unspecified"
-location: "Location not specified"
+location: "Houhai, Nanshan, Shenzhen"
 date: "December 2026"
 cover: "images/csapela-placeholder.svg"
 cover_alt: "CSAPELA typographic placeholder; no photograph supplied"
