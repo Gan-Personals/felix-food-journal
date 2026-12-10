@@ -2,7 +2,7 @@
 title: "LON Food: Hot Pot or a Warm Salad?"
 subtitle: "Fall-off-the-bone ribs and a lovely night outside, but a broth that left me wanting more."
 region: "Unspecified"
-location: "Location not specified"
+location: "Brewtown, Shenzhen, China"
 date: "December 9, 2026"
 cover: "images/lon-food-placeholder.svg"
 cover_alt: "LON Food typographic placeholder; no photograph supplied"
