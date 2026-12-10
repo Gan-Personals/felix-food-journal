@@ -1,11 +1,11 @@
 ---
-title: "CSAPELA: The raspberry loaf that took over dinner"
+title: "TXAPELA: The raspberry loaf that took over dinner"
 subtitle: "A seat by the open doors, and raspberry loaf worth saving for the clams."
 region: "Unspecified"
-location: "Houhai, Nanshan, Shenzhen"
+location: "The Mixc, Nanshan, Shenzhen, China"
 date: "December 2026"
 cover: "images/csapela-placeholder.svg"
-cover_alt: "CSAPELA typographic placeholder; no photograph supplied"
+cover_alt: "TXAPELA typographic placeholder; no photograph supplied"
 ---
 
 I usually know where I am in a meal. Oyster first, something substantial in the middle, maybe dessert if there's room. This one started sensibly enough. Then a raspberry loaf turned up, and by the time I was dipping it in clam broth, I’d more or less promoted it to the main course.
